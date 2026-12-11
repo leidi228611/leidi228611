@@ -1,7 +1,3 @@
-# 磊少 · GitHub 主页 README（可粘贴）
-
-> 放在仓库 `leidi228611/leidi228611` 的 `README.md`，GitHub 个人主页会显示。
-
 # 你好，我是磊少 👋
 
 > 把想法做成能跑的东西 —— **[aileishao.com](https://aileishao.com)**
