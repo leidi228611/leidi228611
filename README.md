@@ -1,34 +1,39 @@
+# 磊少 · GitHub 主页 README（可粘贴）
+
+> 放在仓库 `leidi228611/leidi228611` 的 `README.md`，GitHub 个人主页会显示。
+
 # 你好，我是磊少 👋
 
 > 把想法做成能跑的东西 —— **[aileishao.com](https://aileishao.com)**
 
 我做三件事：**股鉴（A 股模拟交易实验）**、**AI 本地服务商（本地大模型/私有知识库）**、**AI 获客系统（婚纱礼服馆案例）**。
 
-## 🔭 正在做
+## 🔭 最近在做什么
 
 | 项目 | 说明 | 入口 |
 |---|---|---|
-| **股鉴** | A 股模拟交易实验：真实行情、每日买卖、滑点与盈亏留痕，验证「规则到底有没有 edge」 | [aileishao.com/gujian](https://aileishao.com/gujian/) |
-| **AI 本地服务商** | 把大模型、知识库、自动化留在自己的电脑上：本地部署、数据不出内网、私有知识库 | [aileishao.com](https://aileishao.com) |
-| **AI 获客系统** | 婚纱礼服馆案例：线索采集 → AI 意向分析 → 小红书托管 → 图片工坊（[在线演示](https://aileishao.com/demo/)） | [aileishao.com](https://aileishao.com) |
+| **股鉴** | A 股模拟交易实验：真实行情、固定规则、每天自动买卖、滑点与盈亏留痕，用来验证「规则到底有没有 edge」 | [aileishao.com/gujian](https://aileishao.com/gujian/) |
+| **股鉴数据工具** | 从股鉴抽出的 A 股数据基础设施：多源实时行情容错 + 通达信本地日线解析，MIT 开源 | [gujian-data](https://github.com/leidi228611/gujian-data) |
+| **AI 本地服务商** | 把大模型、知识库、自动化留在自己的电脑上：本地部署、数据不出内网 | [aileishao.com](https://aileishao.com) |
+| **AI 获客系统** | 婚纱礼服馆案例：线索采集 → AI 意向分析 → 内容生产 → H5 预约 → 企业微信通知 | [aileishao.com](https://aileishao.com) |
+
+## 🧪 股鉴现在有什么
+
+- **真实行情**：多源实时行情容错（东财/腾讯/同花顺/新浪）
+- **固定规则**：每天 14:52 自动买入，按 T+1/T+2/T+3 到期卖出
+- **全程留痕**：成交价、滑点、费用、盈亏、持仓到期日
+- **公开可查**：[股鉴大屏](https://aileishao.com/gujian/)
+- **五元股实验**：269,972 个样本 + 50 个随机种子回测，结果公开
 
 ## 🛠 开源项目
 
 ### [gujian-data](https://github.com/leidi228611/gujian-data)
 
-> 股鉴数据工具集：A 股实时行情多源容错（东财 / 腾讯 / 同花顺 / 新浪）+ 通达信本地日线解析
+> A 股实时行情多源容错 + 通达信本地日线解析
 
 - 多源自动切换、失败源冷却，买入/卖出独立源顺序
 - `.day` 32 字节解析、复权、指数、全市场健康检查
 - 纯 Python（标准库 + numpy），`pip install -e .` 即用
-
-```python
-from gujian_data.config import Config
-from gujian_data.datasource import DataHub, normalize
-
-hub = DataHub(Config())
-print(hub.quote(normalize("600519")))
-```
 
 ## 🧭 技术栈
 
