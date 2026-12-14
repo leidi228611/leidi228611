@@ -10,7 +10,7 @@
 |---|---|---|
 | **股鉴实验室** | A 股模拟交易实验：真实行情、固定规则、每天自动买卖、滑点与盈亏留痕，用来验证「规则到底有没有 edge」 | [aileishao.com/gujian](https://aileishao.com/gujian/) |
 | **股鉴实验室数据工具** | 从股鉴实验室抽出的 A 股数据基础设施：多源实时行情容错 + 通达信本地日线解析，MIT 开源 | [gujian-data](https://github.com/leidi228611/gujian-data) |
-| **AI 本地服务商** | 把大模型、知识库、自动化留在自己的电脑上：本地部署、数据不出内网 | [aileishao.com](https://aileishao.com) |
+| **AI 本地服务商** | 把大模型、知识库、自动化留在自己的电脑上：本地部署、数据不出内网 | [服务页](https://aileishao.com/services.html) |
 | **AI 获客系统** | 婚纱礼服馆案例：线索采集 → AI 意向分析 → 内容生产 → H5 预约 → 企业微信通知 | [aileishao.com](https://aileishao.com) |
 | **问答库** | AI 本地部署成本、私有知识库选型、股鉴实验室规则、低价股回测的简明结论 | [aileishao.com/qa](https://aileishao.com/qa/) |
 
