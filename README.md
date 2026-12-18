@@ -2,6 +2,8 @@
 
 > 把想法做成能跑的东西 —— **[aileishao.com](https://aileishao.com/?from=github)**
 
+> 🆕 最近开源了 **[gujian-data](https://github.com/leidi228611/gujian-data)**：A 股多源实时行情容错 + 通达信本地日线解析，MIT；不用从零接行情源。
+
 我做三件事：**股鉴实验室（A 股模拟交易实验）**、**AI 本地服务商（本地大模型/私有知识库）**、**AI 获客系统（婚纱礼服馆案例）**。
 
 ## 🔭 最近在做什么
