@@ -1,6 +1,6 @@
 # 你好，我是磊少 👋
 
-> 把想法做成能跑的东西 —— **[aileishao.com](https://aileishao.com)**
+> 把想法做成能跑的东西 —— **[aileishao.com](https://aileishao.com/?from=github)**
 
 我做三件事：**股鉴实验室（A 股模拟交易实验）**、**AI 本地服务商（本地大模型/私有知识库）**、**AI 获客系统（婚纱礼服馆案例）**。
 
@@ -8,20 +8,20 @@
 
 | 项目 | 说明 | 入口 |
 |---|---|---|
-| **股鉴实验室** | A 股模拟交易实验：真实行情、固定规则、每天自动买卖、滑点与盈亏留痕，用来验证「规则到底有没有 edge」 | [aileishao.com/gujian](https://aileishao.com/gujian/) |
+| **股鉴实验室** | A 股模拟交易实验：真实行情、固定规则、每天自动买卖、滑点与盈亏留痕，用来验证「规则到底有没有 edge」 | [aileishao.com/gujian](https://aileishao.com/gujian/?from=github) |
 | **股鉴实验室数据工具** | 从股鉴实验室抽出的 A 股数据基础设施：多源实时行情容错 + 通达信本地日线解析，MIT 开源 | [gujian-data](https://github.com/leidi228611/gujian-data) |
-| **AI 本地服务商** | 把大模型、知识库、自动化留在自己的电脑上：本地部署、数据不出内网 | [服务页](https://aileishao.com/services.html) |
-| **AI 获客系统** | 婚纱礼服馆案例：线索采集 → AI 意向分析 → 内容生产 → H5 预约 → 企业微信通知 | [aileishao.com](https://aileishao.com) |
-| **问答库** | AI 本地部署成本、私有知识库选型、股鉴实验室规则、低价股回测的简明结论 | [aileishao.com/qa](https://aileishao.com/qa/) |
+| **AI 本地服务商** | 把大模型、知识库、自动化留在自己的电脑上：本地部署、数据不出内网 | [服务页](https://aileishao.com/services.html?from=github) |
+| **AI 获客系统** | 婚纱礼服馆案例：线索采集 → AI 意向分析 → 内容生产 → H5 预约 → 企业微信通知 | [aileishao.com](https://aileishao.com/?from=github) |
+| **问答库** | AI 本地部署成本、私有知识库选型、股鉴实验室规则、低价股回测的简明结论 | [aileishao.com/qa](https://aileishao.com/qa/?from=github) |
 
 ## 🧪 股鉴实验室现在有什么
 
 - **真实行情**：多源实时行情容错（东财/腾讯/同花顺/新浪）
 - **固定规则（2026-12-13 起）**：A 为 T+8、B 为 T+11、C 为 T+1；三者都在 10 元内选股、单笔≤5,000、每天最多买 1 只；D 为 5 元内、+5% 卖出、最长 40 个交易日
 - **全程留痕**：成交价、滑点、费用、盈亏、持仓到期日
-- **公开可查**：[股鉴实验室大屏](https://aileishao.com/gujian/) · [规则说明](https://aileishao.com/qa/gujian-rules.html)
+- **公开可查**：[股鉴实验室大屏](https://aileishao.com/gujian/?from=github) · [规则说明](https://aileishao.com/qa/gujian-rules.html?from=github)
 - **五元股实验**：269,972 个样本 + 50 个随机种子回测，结果公开
-- **低价股回测结论**：[5/10/20 元池到底有没有 edge](https://aileishao.com/qa/gujian-edge.html)
+- **低价股回测结论**：[5/10/20 元池到底有没有 edge](https://aileishao.com/qa/gujian-edge.html?from=github)
 
 ## 🛠 开源项目
 
@@ -39,9 +39,9 @@
 
 ## 📫 找我
 
-- 站点：<https://aileishao.com>
-- 关于：<https://aileishao.com/about.html>
-- 问答库：<https://aileishao.com/qa/>
+- 站点：<https://aileishao.com/?from=github>
+- 关于：<https://aileishao.com/about.html?from=github>
+- 问答库：<https://aileishao.com/qa/?from=github>
 - 邮箱：<mailto:61246225@qq.com>
 
 > 本站与仓库内容仅为个人实验记录，不构成任何投资建议；市场有风险，决策需谨慎。
