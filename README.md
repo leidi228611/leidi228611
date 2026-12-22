@@ -18,6 +18,13 @@
 | **AI 获客系统** | 婚纱礼服馆案例：线索采集 → AI 意向分析 → 内容生产 → H5 预约 → 企业微信通知 | [aileishao.com](https://aileishao.com/?from=github) |
 | **问答库** | AI 本地部署成本、私有知识库选型、股鉴实验室规则、低价股回测的简明结论 | [aileishao.com/qa](https://aileishao.com/qa/?from=github) |
 
+## 📚 专题与最新指南
+
+- **[AI 本地部署与本地模型](https://aileishao.com/local-ai/?from=github)**：显卡、成本、私有知识库怎么选
+- **[A股模拟交易实验](https://aileishao.com/stock-lab/?from=github)**：规则、公开账本与回测
+- [本地模型怎么选：7B、14B、32B 分别适合什么场景？](https://aileishao.com/writing/local-model-sizes-2026.html?from=github)
+- [低价股回测为什么容易高估收益？四个偏差，用公开数字对照](https://aileishao.com/writing/low-price-backtest-biases-2026.html?from=github)
+
 ## 🧪 股鉴实验室现在有什么
 
 - **真实行情**：多源实时行情容错（东财/腾讯/同花顺/新浪）
